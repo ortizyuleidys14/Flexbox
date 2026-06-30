@@ -1,0 +1,18 @@
+.contenedor {
+    display: flex;
+    background-color: #9b1a1a;
+    padding: 10px;
+}
+
+.caja {
+    background-color: #f1f1f1;
+    color: rgb(0, 0, 0);
+    padding: 10px;
+    margin: 5ch;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.a { flex: 1; } /* crecer 1 parte */
+.b { flex: 2; } /* crecer 2 partes */
+.c { flex: 1; } /* crecer 1 parte */

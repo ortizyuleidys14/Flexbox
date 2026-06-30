@@ -1,0 +1,19 @@
+.contenedor {
+    display: flex;
+    background-color: #9b2525;
+    padding: 20px;
+    gap: 10px;
+}
+
+.item {
+    background-color: #bd1616;
+    color: white;
+    font-size: 1.5rem;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Cambiar orden visual*/
+.a{ order: 2; }
+.b{ order: 3; }
+.c{ order: 1; }
